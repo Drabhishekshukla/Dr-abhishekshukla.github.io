@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Abhishek Shukla | Academic Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome icons (fixed link) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        (function () {
+            var t = "dark";
+            try { t = localStorage.getItem("theme") || "dark"; } catch (e) {}
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Dr. Abhishek Shukla</div>
+        <div class="nav-clock" aria-live="off">
+            <i class="far fa-clock"></i>
+            <span id="liveClock">--</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#roles">Committees &amp; Editorial</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button class="nav-menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section (photo first) -->
+    <header class="hero-section" id="about">
+        <div class="hero-inner">
+            <figure class="hero-photo">
+                <!-- Put your photo in the same folder and name it photo.jpg -->
+                <img src="photo.jpg" alt="Portrait of Dr. Abhishek Shukla" width="320" height="400">
+            </figure>
+
+            <div class="hero-content">
+                <h1>Dr. Abhishek Shukla</h1>
+                <p class="subtitle">Computer Science &amp; Engineering Department | Ph.D.</p>
+                <p class="bio">Dr. Abhishek Shukla is an Associate Professor in Computer Science and Engineering at R. D. Engineering College Technical Campus, Duhai, Ghaziabad, Uttar Pradesh. He has around 12 years of academic and professional experience in teaching, research, and academic administration.</p>
+
+                <p class="email-line"><i class="fas fa-envelope"></i> <a href="mailto:abhishekknit@gmail.com">abhishekknit@gmail.com</a></p>
+
+                <div class="cta-buttons">
+                    <a href="#publications" class="btn primary-btn">View Research</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                    <a href="https://orcid.org" target="_blank" rel="noopener" class="btn secondary-btn"><i class="fab fa-orcid"></i> ORCID</a>
+                    <a href="https://researchgate.net" target="_blank" rel="noopener" class="btn secondary-btn"><i class="fab fa-researchgate"></i> ResearchGate</a>
+                    <a href="https://inflibnet.ac.in" target="_blank" rel="noopener" class="btn secondary-btn"><i class="fas fa-graduation-cap"></i> Vidwan Profile</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Professional Snapshot / Metrics -->
+    <section class="metrics-container">
+        <div class="metric-card">
+            <i class="fas fa-book-open"></i>
+            <h3>15+</h3>
+            <p>Selected Publications</p>
+        </div>
+        <div class="metric-card">
+            <i class="fas fa-history"></i>
+            <h3>14+ Years</h3>
+            <p>Teaching &amp; IT Experience</p>
+        </div>
+        <div class="metric-card">
+            <i class="fas fa-feather-alt"></i>
+            <h3>20+</h3>
+            <p>Editorial Board Roles</p>
+        </div>
+        <div class="metric-card">
+            <i class="fas fa-user-check"></i>
+            <h3>20+</h3>
+            <p>Reviewer Board</p>
+        </div>
+    </section>
+
+    <!-- Professional Experience & Education -->
+    <section class="timeline-section" id="experience">
+        <h2 class="section-title">Timeline &amp; Journey</h2>
+        <div class="timeline-grid">
+
+            <!-- Left column: Work Experience -->
+            <div class="timeline-col">
+                <h3><i class="fas fa-briefcase"></i> Academic Appointments</h3>
+                <div class="timeline-item">
+                    <span class="date">2016 – Present</span>
+                    <h4>Associate Professor (CSE)</h4>
+                    <p>R. D. Engineering College Technical Campus, Ghaziabad</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2012 – 2016</span>
+                    <h4>Assistant Professor (CSE)</h4>
+                    <p>R. D. Engineering College Technical Campus, Ghaziabad</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2007 – 2012</span>
+                    <h4>Computer Programmer</h4>
+                    <p>Raj Kumar Goel Institute of Technology, Ghaziabad</p>
+                </div>
+            </div>
+
+            <!-- Right column: Education (High School now included here) -->
+            <div class="timeline-col">
+                <h3><i class="fas fa-university"></i> Education</h3>
+                <div class="timeline-item">
+                    <span class="date">2016 (Awarded)</span>
+                    <h4>Ph.D. in Computer Science &amp; Engineering</h4>
+                    <p>Singhania University, Rajasthan</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2007</span>
+                    <h4>Master of Computer Application (MCA)</h4>
+                    <p>Dr. Ram Manohar Lohia Avadh University (First Division)</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2004</span>
+                    <h4>Bachelor of Commerce</h4>
+                    <p>Kamla Nehru Institute of Physical and Social Sciences, Sultanpur</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2000</span>
+                    <h4>Intermediate</h4>
+                    <p>Government Inter College, Sultanpur</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">1998</span>
+                    <h4>High School</h4>
+                    <p>Kendriya Vidyalaya School, Sultanpur</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Research Publications -->
+    <section class="publications-section" id="publications">
+        <h2 class="section-title">Research Publications</h2>
+        <div class="table-wrap">
+            <table class="pub-table">
+                <thead>
+                    <tr>
+                        <th>S.No.</th>
+                        <th>Category</th>
+                        <th>Title</th>
+                        <th>Publication Details</th>
+                        <th>View</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="S.No.">1.</td>
+                        <td data-label="Category">Cryptography</td>
+                        <td data-label="Title">A Survey of Security in Mobile Ad-Hoc Networks using Cryptography</td>
+                        <td data-label="Publication">IJARCSSE, Vol. 4, Issue 10, October 2014</td>
+                        <td data-label="View"><a class="pdf-link" href="document.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> View PDF</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="S.No.">2.</td>
+                        <td data-label="Category">Biometrics</td>
+                        <td data-label="Title">To Provide an Ultimate Security to Bank Lockers Using Multi-Model Biometric Systems</td>
+                        <td data-label="Publication">IJRREST, Vol. 2, No. 2, June 2013</td>
+                        <td data-label="View">—</td>
+                    </tr>
+                    <tr>
+                        <td data-label="S.No.">3.</td>
+                        <td data-label="Category">Network Security</td>
+                        <td data-label="Title">An Analysis of Fuzzy Approach For Detecting Anomalous Behaviour with E-mail Traffic</td>
+                        <td data-label="Publication">IJLREC, Vol. 1, Issue 1, 2013</td>
+                        <td data-label="View">—</td>
+                    </tr>
+                    <tr>
+                        <td data-label="S.No.">4.</td>
+                        <td data-label="Category">Steganography</td>
+                        <td data-label="Title">A Model of Multi-Verifier Channel e-mailing system using Steganography Scheme</td>
+                        <td data-label="Publication">IJCSIT, Vol. 2, No. 1, 2010</td>
+                        <td data-label="View">—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Editorial Boards & Committees -->
+    <section class="roles-section" id="roles">
+        <h2 class="section-title">Editorial Boards &amp; Committee Memberships</h2>
+        <div class="roles-container">
+            <div class="roles-list">
+                <h3><i class="fas fa-edit"></i> Editorial Roles</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Associate Editor, International Journal of Modern Education and Computer Science (IJMECS)</li>
+                    <li><i class="fas fa-check-circle"></i> Editor, International Journal of Advanced Research in Computer Science and Software Engineering (IJARCSSE)</li>
+                    <li><i class="fas fa-check-circle"></i> Editor, International Journal of Computer Science and Mobile Computing (IJCSMC)</li>
+                </ul>
+            </div>
+            <div class="roles-list">
+                <h3><i class="fas fa-users"></i> International Committees</h3>
+                <ul>
+                    <li><i class="fas fa-shield-alt"></i> International Review Committee, IEEE ICECCT 2021</li>
+                    <li><i class="fas fa-shield-alt"></i> Technical Program Committee Reviewer through EDAS for ICOED, Malaysia</li>
+                    <li><i class="fas fa-shield-alt"></i> Technical Review Committee Member, 2nd International Congress, Bangkok, Thailand</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-col footer-about">
+                <h2>Dr. Abhishek Shukla</h2>
+                <p>Associate Professor, Computer Science &amp; Engineering. Open to research collaborations, reviewing duties and academic advisory support.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#publications">Publications</a></li>
+                    <li><a href="#roles">Committees &amp; Editorial</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Research Profiles</h3>
+                <ul>
+                    <li><a href="https://orcid.org" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a></li>
+                    <li><a href="https://researchgate.net" target="_blank" rel="noopener"><i class="fab fa-researchgate"></i> ResearchGate</a></li>
+                    <li><a href="https://inflibnet.ac.in" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Vidwan Profile</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:abhishekknit@gmail.com">abhishekknit@gmail.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> R. D. Engineering College, 9th Mile Stone NH-58, Delhi-Meerut Road, Duhai, Ghaziabad (U.P.) - 201206</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dr. Abhishek Shukla. All Rights Reserved.</p>
+            <a href="#about">Back to top <i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        /* Live date & time with seconds (uses the visitor's own clock/time zone) */
+        (function () {
+            var el = document.getElementById("liveClock");
+            var fmt = new Intl.DateTimeFormat("en-IN", {
+                weekday: "short", day: "2-digit", month: "short", year: "numeric",
+                hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+            });
+            function tick() { el.textContent = fmt.format(new Date()); }
+            tick();
+            setInterval(tick, 1000);
+        })();
+
+        /* Mobile menu */
+        (function () {
+            var btn = document.getElementById("menuBtn");
+            var list = document.getElementById("navLinks");
+            function setOpen(open) {
+                list.classList.toggle("open", open);
+                btn.setAttribute("aria-expanded", open);
+                btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+                btn.innerHTML = open ? '<i class="fas fa-xmark"></i>' : '<i class="fas fa-bars"></i>';
+            }
+            btn.addEventListener("click", function () { setOpen(!list.classList.contains("open")); });
+            list.addEventListener("click", function (e) { if (e.target.tagName === "A") setOpen(false); });
+            window.addEventListener("resize", function () { if (window.innerWidth > 900) setOpen(false); });
+        })();
+
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById("themeToggle");
+            function sync() {
+                var dark = root.getAttribute("data-theme") === "dark";
+                btn.innerHTML = dark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+                btn.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+            }
+            btn.addEventListener("click", function () {
+                var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+                root.setAttribute("data-theme", next);
+                try { localStorage.setItem("theme", next); } catch (e) {}
+                sync();
+            });
+            sync();
+        })();
+    </script>
+</body>
+</html>
